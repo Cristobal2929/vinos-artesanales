@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vinos Artesanales – La esencia del terroir</title>
+  <!-- Google Fonts: Playfair Display (display) + Source Sans Pro (texto) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-primary: #8B0000; /* rojo vino */
+      --color-bg: #fdfdfd;
+      --color-text: #2e2e2e;
+      --font-display: 'Playfair Display', serif;
+      --font-body: 'Source Sans Pro', sans-serif;
+    }
+
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body {
+      font-family: var(--font-body);
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+    a { color: var(--color-primary); text-decoration: none; }
+    a:focus { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+
+    header {
+      position: relative;
+      height: 100vh;
+      min-height: 500px;
+      background: url('https://images.unsplash.com/photo-1524594158345-5d5f5b6c0c5c?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+    }
+    header::before {
+      content: "";
+      position: absolute;
+      inset:0;
+      background: rgba(0,0,0,0.45);
+    }
+    header h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 8vw, 4rem);
+      margin-bottom: .5rem;
+      position: relative;
+    }
+    header p {
+      font-size: clamp(1rem, 3vw, 1.25rem);
+      position: relative;
+    }
+    .cta {
+      margin-top: 1.5rem;
+      display: inline-block;
+      padding: .75rem 1.5rem;
+      background: var(--color-primary);
+      color: #fff;
+      border-radius: .3rem;
+      font-weight: 600;
+      transition: background .3s;
+    }
+    .cta:hover,
+    .cta:focus {
+      background: #a30000;
+    }
+
+    main { padding: 2rem 1rem; max-width: 1200px; margin:auto; }
+    section { margin-bottom: 3rem; }
+    h2 {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      margin-bottom: .75rem;
+      color: var(--color-primary);
+    }
+    .wine-grid {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    .card {
+      background: #fff;
+      border-radius: .5rem;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,.1);
+      transition: transform .3s;
+    }
+    .card:hover,
+    .card:focus-within {
+      transform: translateY(-4px);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 1rem;
+    }
+    .card-content h3 {
+      font-family: var(--font-display);
+      margin-bottom: .5rem;
+      font-size: 1.25rem;
+      color: var(--color-primary);
+    }
+    .card-content p {
+      font-size: .95rem;
+    }
+
+    footer {
+      background: #2e2e2e;
+      color: #ddd;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: .9rem;
+    }
+    footer a { color: #fff; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Vinos Artesanales</h1>
+      <p>Descubre la esencia del terroir en cada copa</p>
+      <a href="#catalogo" class="cta">Ver nuestro catálogo</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre-nosotros">
+      <h2>Sobre nosotros</h2>
+      <p>Somos una bodega familiar que, desde 1998, elige las mejores uvas de viñedos boutique para crear vinos con personalidad propia. Cada botella narra la historia de su suelo, su clima y la pasión de quien la elabora.</p>
+    </section>
+
+    <section id="catalogo">
+      <h2>Catálogo</h2>
+      <div class="wine-grid">
+        <article class="card" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1524594158345-5d5f5b6c0c5c?auto=format&fit=crop&w=400&q=80" alt="Botella de Rioja Reserva">
+          <div class="card-content">
+            <h3>Rioja Reserva 2021</h3>
+            <p>Intenso, con notas de cereza negra y toques de vainilla. Ideal para carnes asadas.</p>
+          </div>
+        </article>
+        <article class="card" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1582719478250-0c9c6e8c5e6b?auto=format&fit=crop&w=400&q=80" alt="Botella de Malbec">
+          <div class="card-content">
+            <h3>Malbec Argentino 2020</h3>
+            <p>Frutado y robusto, con matices de ciruela y chocolate. Perfecto para platos de cordero.</p>
+          </div>
+        </article>
+        <article class="card" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1511925478965-0c5c6c5e5c2c?auto=format&fit=crop&w=400&q=80" alt="Botella de Chardonnay">
+          <div class="card-content">
+            <h3>Chardonnay 2022</h3>
+            <p>Fresco y elegante, con aromas de manzana verde y notas minerales. Ideal para pescados y mariscos.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Quieres saber más? Escríbenos y te ayudaremos a elegir el vino perfecto para tu ocasión.</p>
+      <form id="contactForm">
+        <label for="nombre">Nombre</label><br>
+        <input type="text" id="nombre" name="nombre" required style="width:100%;margin-bottom:.5rem;"><br>
+        <label for="email">Correo electrónico</label><br>
+        <input type="email" id="email" name="email" required style="width:100%;margin-bottom:.5rem;"><br>
+        <label for="mensaje">Mensaje</label><br>
+        <textarea id="mensaje" name="mensaje" rows="4" required style="width:100%;margin-bottom:.5rem;"></textarea><br>
+        <button type="submit" class="cta">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Vinos Artesanales – Todos los derechos reservados.</p>
+    <p><a href="#sobre-nosotros">Sobre nosotros</a> | <a href="#catalogo">Catálogo</a> | <a href="#contacto">Contacto</a></p>
+  </footer>
+
+  <script>
+    // Simple feedback al enviar el formulario
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('¡Gracias! Nos pondremos en contacto pronto.');
+      form.reset();
+    });
+  </script>
+</body>
+</html>
